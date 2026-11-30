@@ -21,7 +21,7 @@ http://edge01.cdn.omxx.net:80/live/fr/fr/nat_geo/nat_geo_wild/index.m3u8
 #EXTINF:-1 tvg-id="natgeo.fr" tvg-name="NAT GEO HD" tvg-logo="https://i5.satexpat.com/cha/be/nat-geo-95x25.png" group-title="DUCUMENTAIRE FR",FR | NAT GEO HD
 http://edge01.cdn.omxx.net:80/live/fr/fr/nat_geo/nat_geo/index.m3u8
 #EXTINF:-1 tvg-id="planeteplus.fr" tvg-name="PLANETE+ HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/4492627" group-title="DUCUMENTAIRE FR",FR | PLANETE+ HD
-http://edge01.cdn.omxx.net:80/live/fr/fr/unit/planete_ci/index.m3u8
+http://edge01.cdn.omxx.net:80/live/fr/fr/unit/planete/index.m3u8
 #EXTINF:-1 tvg-id="PlaneteAction.fr" tvg-name="PLANETE+ AVENTURE HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/588/canal-ouah/CHN43FN/CHN43FN_588_120122" group-title="DUCUMENTAIRE FR",FR | PLANETE+ AVENTURE HD
 http://edge01.cdn.omxx.net:80/live/fr/fr/unit/planete_a_e_hd/index.m3u8
 #EXTINF:-1 tvg-id="planetecrimeinvestigation.fr" tvg-name="PLANETE+ CRIME HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/587/canal-ouah/CHN43FN/CHN43FN_587_120122" group-title="DUCUMENTAIRE FR",FR | PLANETE+ CRIME HD
