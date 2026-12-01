@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://c8.alamy.com/comp/TANJMY/das-logo-der-marke-the-logo-of-the-brand-dazn-TANJMY.jpg", DAZN FR
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e36a022ebb926c27be748120ee84ba25:38d6c1a6a72ccfa2de3ee87e7c4b9413
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4iwda3trn/out/v1/98e15860204b4f9cad04a34ea986223f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=554e2109bb2059b55802295e8dd88c56:e01fa3e53dcc97594be5eea9364d931e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7idkzqndkq/out/v1/f517c7f94190437b95048f3c405df1c8/cenc.mpd
 #EXTINF:-1 tvg-logo="https://c8.alamy.com/comp/TANJMY/das-logo-der-marke-the-logo-of-the-brand-dazn-TANJMY.jpg", DAZN DE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e
