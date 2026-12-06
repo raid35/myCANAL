@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="beINSPORTS1.fr" tvg-name="FR | BEIN SPORT 1 HD" tvg-logo="https://prod-media.beinsports.com/image/85029984d97fda2dd293f3c7d6cf0c0d.128.png?ver=03-06-2025" group-title="SPORT FR",FR | BEIN SPORT 1 HD
-http://streaming.icdn365.net:80/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTS2.fr" tvg-name="FR | BEIN SPORT 2 HD" tvg-logo="https://prod-media.beinsports.com/image/a5603bab80b01482a13023b47f67193a.128.png?ver=03-06-2025" group-title="SPORT FR",FR | BEIN SPORT 2 HD
-http://streaming.icdn365.net:80/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTS3.fr" tvg-name="FR | BEIN SPORT 3 HD" tvg-logo="https://prod-media.beinsports.com/image/d2dec7dfa1b1393f4b5dced45011b955.128.png?ver=03-06-2025" group-title="SPORT FR",FR | BEIN SPORT 3 HD
 http://unxnanuf.ntsfkad.com/live/VZSU8XUR/MFZK4C3W/226.ts
 http://81637.org:2052/HkKQMH6j2AYS/97MuZD4HgkrK/4208
