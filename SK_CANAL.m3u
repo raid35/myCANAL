@@ -1,14 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport_m7_50.png" ,Canal+ Sport CZ
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/aso_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport2_m7_50.png" ,Canal+ Sport 2
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/duhok_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport3_m7_50.png" ,Canal+ Sport 3
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/ld_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport4_m7_50.png" ,Canal+ Sport 4
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/nrt_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport5_m7_50.png" ,Canal+ Sport 5
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport6_m7_50.png" ,Canal+ Sport 6
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport7_m7_50.png" ,Canal+ Sport 7
