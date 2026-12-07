@@ -1,14 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.U3dqdZeXAuzcU4bpXlGBfgHaHa?w=179&h=180&c=7&r=0&o=7&pid=1.7&rm=3" ,aso_sport
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/aso_sport/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/aso_sport/index.m3u8#Intent;scheme=http;type=video/*;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://duhoktv.net/wp-content/uploads/2021/01/M00074.png.png" ,Canal+ Sport 2
-http://edge02.cdn.omxx.net:80/live/ku/ku/unit/duhok_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/duhok_sport/index.m3u8#Intent;scheme=http;type=video/*;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.QghLqIZttCguJvRNwcdhtgAAAA?w=148&h=159&c=7&r=0&o=7&pid=1.7&rm=3" ,ld_sport
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/ld_sport/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/ld_sport/index.m3u8#Intent;scheme=http;type=video/*;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.dvC9ZDJ2rchfyns_JmYtLwHaHa?w=147&h=180&c=7&r=0&o=7&pid=1.7&rm=3" ,nrt_sport
-http://edge02.cdn.omxx.net:80/live/ku/ku/unit/nrt_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/nrt_sport/index.m3u8#Intent;scheme=http;type=video/*;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://duhoktv.net/wp-content/uploads/2021/01/M00074.png.png" ,sima_sport
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8#Intent;scheme=http;type=video/*;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport6_m7_50.png" ,Canal+ Sport 6
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport7_m7_50.png" ,Canal+ Sport 7
