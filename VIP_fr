@@ -14,7 +14,7 @@ https://ev-fast-mpd.starzplayarabia.com/live/eds/W9/DASH/W9.mpd
 https://ev-fast-mpd.starzplayarabia.com/live/eds/6ter/DASH/6ter.mpd
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6TER HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fbb6563/uploads/media/19_CHN43FN_521.png" group-title="FRANCE HD",6TER 
 https://list.iptvcat.net/my_list/s/fedfc7b61fb1dc4567cecf8ad3950a3e.m3u8
-#EXTINF:-1 tvg-id="France 3.fr" tvg-name="France 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fbb6563/uploads/media/19_CHN43FN_521.png" group-title="FRANCE HD", France 3
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ecca79e/uploads/media/05_CHN43FN_543.png" group-title="FRANCE HD",FRANCE 3 
 https://list.iptvcat.net/my_list/s/fedfc7b61fb1dc4567cecf8ad3950a3e.m3u8
 #EXTINF:-1 tvg-id="actiontv.fr" tvg-name="actiontv HD" tvg-logo="https://www.actiontv.fr/upload/media/action-600af632bf000.png" group-title="FRANCE HD",actiontv
 https://list.iptvcat.net/my_list/s/6872c2f09d36e50e2d76f21137bbe7af.m3u8
@@ -40,7 +40,7 @@ https://list.iptvcat.net/my_list/s/26d513ca5a1511989b90e57aeed1f629.m3u8
 https://list.iptvcat.net/my_list/s/c4c3c7e4c5bed6495973316896e0ce96.m3u8
 #EXTINF:-1 tvg-id="automoto-lachaine.fr" tvg-name="automoto-lachaine HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",automoto-lachaine
 https://list.iptvcat.net/my_list/s/c4c3c7e4c5bed6495973316896e0ce96.m3u8
-#EXTINF:-1 tvg-id="L'Equipe.fr" tvg-name="L'Equipe HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",L'Equipe
+#EXTINF:-1 tvg-id="" tvg-name="FR | L'EQUIPE 21" tvg-logo="https://www.lequipe.fr/_medias/img-photo-png/logoeqp/1500000002596423/0-0-0-70/4fe1d.png" group-title="Français ",FR | L'EQUIPE 21
 https://list.iptvcat.net/my_list/s/19d19cd9f08b26efa93d979802dd00e3.m3u8
 #EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.NgCkdSotesoA8qwui2xELwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"group-title="FRANCE HD", ITALIA1 SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
