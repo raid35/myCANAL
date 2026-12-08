@@ -12,6 +12,8 @@ https://ev-fast-mpd.starzplayarabia.com/live/eds/W9/DASH/W9.mpd
 https://ev-fast-mpd.starzplayarabia.com/live/eds/6ter/DASH/6ter.mpd
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6TER HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fbb6563/uploads/media/19_CHN43FN_521.png" group-title="FRANCE HD",6TER 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/480x270/filters:quality(80)/image/6706963ed2954/uploads/media/CHN43FB_cstar_20171124_CSTAR-1.png" group-title="FRANCE HD",STAR
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
 #EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ecca79e/uploads/media/05_CHN43FN_543.png" group-title="FRANCE HD",FRANCE 3 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="actiontv.fr" tvg-name="actiontv HD" tvg-logo="https://www.actiontv.fr/upload/media/action-600af632bf000.png" group-title="FRANCE HD",actiontv
@@ -19,7 +21,9 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m
 #EXTINF:-1 tvg-id="tvbreizh.fr" tvg-name="tvbreizh HD" tvg-logo="https://tvbreizh.fr/themes/custom/tvbreizh/images/tvb_logo.png" group-title="FRANCE HD",tvbreizh
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://assets-bundle.6cloud.fr/m6/24/svg-sprite/marginless.svg#tevareplay" group-title="FRANCE HD",Téva
-https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
+#EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://www.parispremiere.com/assets/images/core/c-logo-PP.png" group-title="FRANCE HD",Paris Premiere
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
 #EXTINF:-1 tvg-id="t18.fr" tvg-name="t18 HD" tvg-logo="https://cdn.t18.fr/build/static/images/logos/t18.svg" group-title="FRANCE HD",t18
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6_Music.fr" tvg-name="M6_Music HD" tvg-logo="https://h.top4top.io/p_3967g02sg1.jpg" group-title="FRANCE HD",M6_Music HD
