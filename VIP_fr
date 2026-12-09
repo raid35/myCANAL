@@ -1,21 +1,43 @@
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fdef60d/uploads/media/21_CHN43FN_526.png" group-title="FRANCE HD",TF1 SERIES FILMS
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="TFX HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f4c6e45/uploads/media/13_CHN43FN_570.png" group-title="FRANCE HD",TFX 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TiVi5Monde.fr@SD",TiVi5 Monde [Geo-blocked]
+https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
+#EXTINF:-1 tvg-id="TMC.fr@SD",TMC (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TMC.fr@HD",TMC HD (1080p) [Geo-blocked]
+http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+#EXTINF:-1 tvg-id="France2.fr" tvg-name="FRANCE 2 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909e969177/uploads/media/04_CHN43FN_26.png" group-title="FRANCE HD",FRANCE 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ecca79e/uploads/media/05_CHN43FN_543.png" group-title="FRANCE HD",FRANCE 3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France4.fr" tvg-name="FRANCE 4 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909eba8862/uploads/media/06_CHN43FN_544.png" group-title="FRANCE HD",FRANCE 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France5.fr" tvg-name="FRANCE 5 HD" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~5f611b705ca3f017.png/40x40/quality/80/france-5.png" group-title="FRANCE HD",FRANCE 5
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ef17ca4/uploads/media/08_CHN43FN_313.png" group-title="FRANCE HD",M6 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=abf7feb9a2acc125ad47d5cc826af07b:2cbdff4c6d869474ac2dbc81f7ec8eed
-https://ev-fast-mpd.starzplayarabia.com/live/eds/M6/DASH/M6.mpd 
-#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=678f053f69300b5047b321962c752773:ea20e52073f9baaf1855b7621e1e8213
-https://ev-fast-mpd.starzplayarabia.com/live/eds/W9/DASH/W9.mpd
+https://ev-fast-mpd.starzplayarabia.com/live/eds/M6/DASH/M6.mpd
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6TER HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fbb6563/uploads/media/19_CHN43FN_521.png" group-title="FRANCE HD",6TER 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1593506659b7feb11acacba48f8a6794:20f2dba741eaeb92aa5520f6556f67db
 https://ev-fast-mpd.starzplayarabia.com/live/eds/6ter/DASH/6ter.mpd
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6TER HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fbb6563/uploads/media/19_CHN43FN_521.png" group-title="FRANCE HD",6TER 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=678f053f69300b5047b321962c752773:ea20e52073f9baaf1855b7621e1e8213
+https://ev-fast-mpd.starzplayarabia.com/live/eds/W9/DASH/W9.mpd
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ecca79e/uploads/media/05_CHN43FN_543.png" group-title="FRANCE HD", SerieClub
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/480x270/filters:quality(80)/image/6706963ed2954/uploads/media/CHN43FB_cstar_20171124_CSTAR-1.png" group-title="FRANCE HD",STAR
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
-#EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909ecca79e/uploads/media/05_CHN43FN_543.png" group-title="FRANCE HD",FRANCE 3 
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="actiontv.fr" tvg-name="actiontv HD" tvg-logo="https://www.actiontv.fr/upload/media/action-600af632bf000.png" group-title="FRANCE HD",actiontv
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="tvbreizh.fr" tvg-name="tvbreizh HD" tvg-logo="https://tvbreizh.fr/themes/custom/tvbreizh/images/tvb_logo.png" group-title="FRANCE HD",tvbreizh
@@ -26,6 +48,8 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
 #EXTINF:-1 tvg-id="t18.fr" tvg-name="t18 HD" tvg-logo="https://cdn.t18.fr/build/static/images/logos/t18.svg" group-title="FRANCE HD",t18
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr@SD",13eme Rue (1080p)
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="M6_Music.fr" tvg-name="M6_Music HD" tvg-logo="https://h.top4top.io/p_3967g02sg1.jpg" group-title="FRANCE HD",M6_Music HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9ae79d0573bab855ff6c43eb7287caa1:d4c90f891a4b57def870b04fd247f1cb
@@ -38,17 +62,37 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ScienceEtVieTV.fr" tvg-name="SCIENCE & VIE TV HD" tvg-logo="https://www.science-et-vie.tv/upload/media/svtv-600af7be54ccb.png" group-title="DUCUMENTAIRE FR",FR | SCIENCE & VIE TV 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="NatureTime.fr" tvg-name="NatureTime HD" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.asJsCxmEdYOj9bJwE2FfXgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD",NatureTime
-https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist1080_pl.m3u8
+#EXTINF:-1 tvg-id="histoire.fr" tvg-name="HISTOIRE TV HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/550/canal-ouah/CHN43FN/CHN43FN_550_20211018" group-title="DUCUMENTAIRE FR",FR | HISTOIRE TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="toutelhistoire.fr" tvg-name="toutelhistoire HD" tvg-logo="https://www.toutelhistoire.com/upload/media/tlh-6012bcb35c363.png" group-title="FRANCE HD",toutelhistoire
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMC Decouverte" tvg-name="RMC Decouverte" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/17d8a9a0-2d6b-445b-91b2-100338bb7b5a.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR | RMC Decouverte
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMC life" tvg-name="RMC life" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/d3410adb-a863-449c-a5cb-77dbe5c9565c.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR | RMC life
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMC Story" tvg-name="RMC Story" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/d3410adb-a863-449c-a5cb-77dbe5c9565c.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR |RMC Story
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.fr" tvg-name="NatureTime HD" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.asJsCxmEdYOj9bJwE2FfXgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD",NatureTime
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist1080_pl.m3u8
+#EXTINF:-1 tvg-id="VosgesTV.fr@SD",Vosges Télévision 
+https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 #EXTINF:-1 tvg-id="automoto-lachaine.fr" tvg-name="automoto-lachaine HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",automoto-lachaine
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FR | L'EQUIPE 21" tvg-logo="https://www.lequipe.fr/_medias/img-photo-png/logoeqp/1500000002596423/0-0-0-70/4fe1d.png" group-title="Français ",FR | L'EQUIPE 21
 https://dq37unyetkpcz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/9dbdc620-4156-48d3-87a7-114da032cd24/3.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.NgCkdSotesoA8qwui2xELwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"group-title="FRANCE HD", ITALIA1 SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587
-https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.dbWmi3-nFciIbATm2uQNowHaEK?w=270&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="TV",Das Erste
-https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
+https://d1x87j1jmcypab.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD",Sony One Favoris 
+https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD",Sony One Favoris 
+https://d21fkiqbljd83t.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneHitsAction.fr@HD",Sony One Hits Action 
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneHitsAction.fr@HD",Sony One Hits Action 
+https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD",Sony One Hits Comedie 
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD",Sony One Hits Comedie 
+https://d3nvxupr08boay.cloudfront.net/playlist.m3u8
