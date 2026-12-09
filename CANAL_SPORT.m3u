@@ -1,8 +1,8 @@
 #EXTINF:-1 tvg-id="canalplusfoot.fr" tvg-name="CANAL+ FOOT FHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40208/canal-ouah/CHN43FN/CHN43FN_19_29082023" group-title="SPORT FR",CANAL+ FOOT FHD
-http://edge01.cdn.omxx.net:80/live/fr/fr/unit/canal_foot/index.m3u8
+http://16k.xyz:2082/live/AliHassoun/ZSdjeFjncKkY/287735.m3u8
 http://81637.org:2052/live/HkKQMH6j2AYS/97MuZD4HgkrK/15394.ts
 #EXTINF:-1 tvg-id="canalplussport360.fr" tvg-name="CANAL+ SPORT360 FHD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/1920x/filters:quality(%7BimageQualityPercentage%7D)/image/699dc96a34273/uploads/media/C_360.png" group-title="SPORT FR",CANAL+ SPORT360 FHD
-http://streaming.icdn365.net:80/live/fr/fr/unit/canal_sport_360_4k/index.m3u8
+http://16k.xyz:2082/live/AliHassoun/ZSdjeFjncKkY/302936.ts
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="CANAL+ SPORT FHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40075/canal-ouah/CHN43FN/CHN43FN_177_29082023" group-title="SPORT FR",CANAL+ SPORT FHD
 http://edge01.cdn.omxx.net:80/live/fr/fr/unit/canal_sport/index.m3u8
 http://81637.org:2052/live/HkKQMH6j2AYS/97MuZD4HgkrK/27006.ts
