@@ -30,7 +30,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 https://ev-fast-mpd.starzplayarabia.com/live/eds/W9/DASH/W9.mpd
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="rtl9.fr" group-title="generalist",RTL9
+#EXTINF:-1 tvg-id="SerieClub" tvg-name="RTL9" tvg-logo="https://i.imgur.com/nFqjVNW.png" tvg-chno="90" channel-id="90",RTL9 CH
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.yo5cZKw253C6IIk4izsEOQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD", SerieClub
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
@@ -44,6 +44,8 @@ https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlis
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
 #EXTINF:-1 tvg-id="paris_premiere.fr" tvg-name="paris_premiere HD" tvg-logo="https://www.parispremiere.com/assets/images/core/c-logo-PP.png" group-title="FRANCE HD",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f39e9e4/uploads/media/12_CHN43FN_584.png" group-title="FRANCE HD", AB1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rts1.ch" group-title="generalist",RTS un
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="t18.fr" tvg-name="t18 HD" tvg-logo="https://cdn.t18.fr/build/static/images/logos/t18.svg" group-title="FRANCE HD",t18
