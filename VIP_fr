@@ -1,5 +1,5 @@
 #EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD
-http://185.244.37.56:8008/sunshine/qIA4qFZKcTV6AcGcghW9--J9b-WG3jEIzhN5XoouDzT9H9H-J1a1yzmxo5yxM46u9WmG1Z-eXuJ8BsshmB_9OlCp5q-lPFSEHUY14IwUGEYoC6ZiOt83Z6uN5nCMCHPYNgd2hpJ3bcHXLnQubYq6fX5S50aUSFk1aItK6lFyx2SKMQxJK29pOHDe7goaW4P6ZpWHdtNIsS1uHSrxTMAqneX8cXFUa6Cc959-xuMlYHC9tbIaOPi1K7Mo6zUUid8BeeUqr0G8lGKomymdh4S4hwdSmFJ3tpXTvUJv8R8ZpqrweRTGWzy_45zGMVG-GdzD/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/jxSpM3J2h32lbDQE7VlXmrp7QfVPDWR7ismyTHBrrLh4DGAhyASVSWaFv0vyYxzXcTvEAJP6lq7KPxcs7dVQ4BFxxQnNrJalzzzQoHt7_FBd_Ubhw5p2xHw67v9gSs4Zo9OKUui0X9z_Iaa6Nqo_UXMwdky00cSDGcGx1VvixvWyXToQlNkDCLQAqP7OJekluhL1BFSSxONxY2oNXbTveluPAxZLSiVzCpQlcAEHdYwyHKgNicqvSvWtwsLVpnAn/hls/index.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fdef60d/uploads/media/21_CHN43FN_526.png" group-title="FRANCE HD",TF1 SERIES FILMS
@@ -46,6 +46,8 @@ https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlis
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
 #EXTINF:-1 tvg-id="paris_premiere.fr" tvg-name="paris_premiere HD" tvg-logo="https://www.parispremiere.com/assets/images/core/c-logo-PP.png" group-title="FRANCE HD",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="scifi.fr" tvg-name="scifi HD" tvg-logo="https://www.francetvpub.fr/wp-content/uploads/2015/10/scifi_logo_colour_alpha_rgb-300x173.png" group-title="FRANCE HD",scifi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f39e9e4/uploads/media/12_CHN43FN_584.png" group-title="FRANCE HD", AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rts1.ch" group-title="generalist",RTS un
@@ -83,7 +85,7 @@ https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 #EXTINF:-1 tvg-id="automoto-lachaine.fr" tvg-name="automoto-lachaine HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",automoto-lachaine
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FR | L'EQUIPE 21" tvg-logo="https://www.lequipe.fr/_medias/img-photo-png/logoeqp/1500000002596423/0-0-0-70/4fe1d.png" group-title="Français ",FR | L'EQUIPE 21
-https://dq37unyetkpcz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/9dbdc620-4156-48d3-87a7-114da032cd24/3.m3u8
+https://dq37unyetkpcz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/92a71616-0de2-4bce-8523-93a2cf5f9304/4.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
