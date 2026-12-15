@@ -1,4 +1,4 @@
-#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD
+#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="CINE+ CLASSIC  HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/531/canal-ouah/CHN43FN/CHN43FN_531_20240703-2TQN" group-title="myCANAL CINEMA FR",FR | CINE+ CLASSIC 
 http://109.205.187.150:8008/sunshine/jxSpM3J2h32lbDQE7VlXmrp7QfVPDWR7ismyTHBrrLh4DGAhyASVSWaFv0vyYxzXcTvEAJP6lq7KPxcs7dVQ4BFxxQnNrJalzzzQoHt7_FBd_Ubhw5p2xHw67v9gSs4Zo9OKUui0X9z_Iaa6Nqo_UXMwdky00cSDGcGx1VvixvWyXToQlNkDCLQAqP7OJekluhL1BFSSxONxY2oNXbTveluPAxZLSiVzCpQlcAEHdYwyHKgNicqvSvWtwsLVpnAn/hls/index.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
