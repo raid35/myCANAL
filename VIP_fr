@@ -47,7 +47,7 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="paris_premiere.fr" tvg-name="paris_premiere HD" tvg-logo="https://www.parispremiere.com/assets/images/core/c-logo-PP.png" group-title="FRANCE HD",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="scifi.fr" tvg-name="scifi HD" tvg-logo="https://www.francetvpub.fr/wp-content/uploads/2015/10/scifi_logo_colour_alpha_rgb-300x173.png" group-title="FRANCE HD",scifi
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+https://list.iptvcat.net/my_list/s/f696da80103a41bbf84f0cc81fd86235.m3u8
 #EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f39e9e4/uploads/media/12_CHN43FN_584.png" group-title="FRANCE HD", AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rts1.ch" group-title="generalist",RTS un
