@@ -1,5 +1,5 @@
-#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="CINE+ CLASSIC  HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/531/canal-ouah/CHN43FN/CHN43FN_531_20240703-2TQN" group-title="myCANAL CINEMA FR",FR | CINE+ CLASSIC 
-http://185.244.37.56:8008/sunshine/JK30uSDNH0faaMtmpSRKNRZ5gmXZ9rRL1HYMSUXT_mCR4bdOhterzgE4ANtAIULQcXmF_25AvgcpqIOXSudlfLpxgVoaLWPCwoyBdrLlDQmiXAzGQbNBjQsgZZ_UMkSdJTP-dATAUpA7JilsQ3kIjm-2vSYx8sjlCeAxpj0J7ZN7FhwmWJEWzjRAf2eeIicSYPnAXxOskKBiuBnyljFYWOMlhfV8nRaaOg4N7xgRodxFrBG-qNzkgBeYPNsLomApx3xUMCpHjdvkZjwQpTVwkYxBSFOX8YMDZmBo14tL4gOiDnm9jidmegqgAGpt2vfB/hls/index.m3u8
+#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="CINE+ CLASSIC  HD" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
+http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909fdef60d/uploads/media/21_CHN43FN_526.png" group-title="FRANCE HD",TF1 SERIES FILMS
