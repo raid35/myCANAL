@@ -20,6 +20,9 @@ http://81637.org:2052/HkKQMH6j2AYS/97MuZD4HgkrK/20069
 http://81637.org:2052/HkKQMH6j2AYS/97MuZD4HgkrK/324
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
-#EXTM3U
 #EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR" x-enc="v1.FAXic2JlOxdZFE4LedD__A.7E3j-5_7h7YMKm2B.zCsto40AKz4TgKoarhUgXckw96EZurPc6gZtIJ_Iqzzl2GFjYgQzKzJPQOW5BFQtg1BkNaEi55t8PmPdVnSO1SYZsbc6qac8UiJEZIfL7liqmuwe_ygRCyhJ63sIMN2t",FR | CANAL+ 4K UHD
 enc://v1.FAXic2JlOxdZFE4LedD__A.7E3j-5_7h7YMKm2B.zCsto40AKz4TgKoarhUgXckw96EZurPc6gZtIJ_Iqzzl2GFjYgQzKzJPQOW5BFQtg1BkNaEi55t8PmPdVnSO1SYZsbc6qac8UiJEZIfL7liqmuwe_ygRCyhJ63sIMN2t
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="ALGERIA |A| ",DZ | AL HEDDAF TV
+enc://v1.bYyiDHL5rCKYuMiPO9_MLw.0PC52gIEdn3b-BEU.ctuuD_eq3ORoXc2-ds6W9V71-FsHO4YuZhDHFCNOvIi8Eb6f5QQkGTAcMwK7q9jUU8Zc7LHP5PAx7T3VbitGgoziYMZTgApgqZw5pXk
+#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="ALL SPORTS",beIN Sports 2
+enc://v1.Esl07wAxfk82SUoU3BXR8Q.yOMWiy4yZff6gsLi.HXux5ERzSI44CNh-KWETW9jPTIhkHbD8j2QJQFMqF7XcIblyJtrugY9aiNs2sxxr5WmqHVP_q3_iUuKxCtpxoagmhYeGBoYrfdkhjW_EDuTFnhSIDv2eOP04vCS6ZEQAoGAkCfBIniuwI1581IlAir8Dwj_rKXUab965AZ4w8bJRT5X-PAVgoscI
