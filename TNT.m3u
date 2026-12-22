@@ -20,15 +20,11 @@ http://81637.org:2052/HkKQMH6j2AYS/97MuZD4HgkrK/20069
 http://81637.org:2052/HkKQMH6j2AYS/97MuZD4HgkrK/324
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/608909f284ac7/uploads/media/11_CHN43FN_296.png" group-title="FRANCE HD",W9 HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DZ | ENNAHAR TV " tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/DZ/DZ.ennahar.news.png" group-title="ALGERIA |A| ",DZ | ENNAHAR TV
-enc://v1.AhWdjxLINK2QdiBuNx7Llg.ZZ0DjdIJCuTQQr4P.rEVhwRZNsE2yyr0j3N5n-ts7tq00uO0C_HDShYC3XBEXTtC6LYjlU4ymYdiWCbwHJ9qUe5GwIkAUY3LpvScvRsjRvyqqtMfFpwdHxqi_XNeL5BWF2Z4
-#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="ALGERIA |A| ",DZ | AL HEDDAF TV
-enc://v1.FvbsIqv9DeE_7KMxGRSWLQ.sl1dz_rbh5_q8yEO.oFVw3pjZ1KsUo5x338srjkBaEGOb_Dy19fQwaxXg-NbEZSDKTVDI_8M_B80hJaLuNsfHJgFaR2tc3wWKNj6EE6BuzfZy1U0ojcNAB3g
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title="BEIN SPORT", BEIN 3
-enc://v1.fK6YSvdPIa5U1ZmfCl9pZg.SDG0HfcnzkOa1srW._JXm9HwmYHtRiFWumT0y6p0P9f5YTbfL7nbiFh1HitJIP6CcLralzlIGgVISL-7l2F6n4_t5aY-W_0j7ugSl3L2aItE6-d2j-zDD9w3PIDkvLG0aFJe8QCSwl9endEluchRIHiAJ6oChK5UyaIs_z9DS1t5J2kzy6xyWsrmC5Xy18xKRFyT_8Q-iY1kAmQYwcN-_eZPANbIXfYgc2qErSd7hujYWX8ybrjPpBSFAmA04GZNLhQNVFpQsWyj5dx8L7cfThICLIySjKoujcaN2hTliVEz83EhGcMUbcq7-VTHlUrBsdSDTHtxpvmUkMMUGJbQiy0-p_mpeiEXnjb8ILkbLbfUtkgZO9A5_Md_zrWrs0luvNWAkw0ho4KBJQ5aBsxu1i8u3GJkc3T5aHwvkkkSAEAoWk2qV6w9oL4xujxzDWA-22IDZEHlVOWLzHr6DGWfm8x2nQEJQW9_Yl1HHBnruRfLhFut_tNDbcXqK4xC6WhNj7aNE9m8s0T0MPvxtQRB1rw9OQTHwx3o5HPYN9SbsUqs5dEZ8f0-wFAzvedB8vTVZw9s8wMHl7Wq5m6ALYg
-#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="ALL SPORTS",beIN Sports 2
-enc://v1.hg5cW6kSrLbMobsSOPdGDw.EJKbXeybYonXfKqc.VexsbawDMZD67ckeHwFXUzKtImPQO7WtK8D9KmrGTc6LKnh9vRVfY2tMoAIXOnx7a_XQzwJoxZT2zfLNC2_PjaH2a_XpQE05PmQluD_H3mZa9JHt68BobwJO0khGkKBARdGBjBvmdkOPDAZNJIqhzZ7lYftN5M9muacBcmu4g_O-3u041J1-Cmro
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 1 
-enc://v1.W--9krI6j4FFgVC-OlZbMQ.C9pENOL2tu10AXEE.WgwJmmS3NId8AefcT3vSWgNjOsWkKX0lWyMGT-vEL-HKoUriti6waenme4-5fXcFfcqM1ZzqQK-if25izGF9ppk-J9fo7EvTlqKnTj1UrnVtyODwmuaf5TSmKg
 #EXTINF:-1 tvg-id="ushuaiatv.fr" tvg-name="USHUAÏA TV HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/142/canal-ouah/CHN43FN/CHN43FN_142_20211018" group-title="FRANCE HD",USHUAÏA 
-https://r.eu.cdn-enc://v1.BS4D12_Hlqnnl_tYWkBtsQ.BSLJ1fjVbWdvLa42.NBTCqh2z9eYx47T_20M3xMDb2Jsh6N2ihYIKX4n3G0FAjrBo0rK9nANrb7DNYu5-7RUULqREAtE6oKeEjApnVDx2EmKCuw50LJYPttLJPnxudnIDKL-SaKUc6FzSRFqT
+enc://v1.4mSGhlZZJaVbZeb-e4ujuA.gkTU1SgIhvKbnXr5.2UG1nDqqaaxacC0H_i0s5zFqyQTPWYKlxFJYoMvWnUM_WjCEUzlJMRpQSPWJLBk1vWZowz8NWg7Krn9S7Dk8kIkaqsFpyWp_GHMAx66dc2gd8r4z7ixDFMno9uEacjvj
+#EXTINF:-1 tvg-id="" tvg-name="beIN Sports 2" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="ALL SPORTS",beIN Sports 2
+enc://v1.fK7bWW6wDh6rKACTQ9d8PA.R4z1naGOaZtrERHr.VRmVhQstSqEwhyIhQvi6t0fol1A3pwY7zQNDiN7Vzltx_4I9WKCNs_lefTj8wade_vxhQnVllVbPgEYp7uWZdUhaQu1L9EHkmvEb-Rkd8Dk7tGHE_-BdCakWxaA9quALCgM8GYXR-KEJhDTk7TewdBgg3Q01_vvx04z2pZ8cUnhhllYg0gzxhvRf
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="ALGERIA |A| ",DZ | AL HEDDAF TV
+enc://v1.g5tVbdiY8Es_BaJdmfNr2w.2MgDshUKguGob0MV.5FgY900q0FRYgb7hUW7SwfP-O0a1nwh0bWqj-DbVV66Q7Bo1PJiBLCcRFpGTLGXZeH-t6zThHuAsa1j8I_Xz0Cw5M8A8_qWei3Fx7MM
+#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="LA-UNE" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
+enc://v1.GLf5jsBLq8BBQbjnt8nP0w.nsDZw7jQAK5nGNKV.OR9_rsJLzgCmT8puy7LVH2CeK8CIRXEeHAN8X7Chj-gf2bOm4X1HTPeYSRFbx9YeryGit75xAqq7fo_rC8IAg0M_x7j0-TcLeYk2g5IXsPc9fKehopawhg
