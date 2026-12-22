@@ -1,3 +1,5 @@
+#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD
+https://list.iptvcat.net/my_list/s/cbe1cfc2af3f7e9eb292fe360a73a3cb.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="CINE+ CLASSIC  HD" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
 http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
