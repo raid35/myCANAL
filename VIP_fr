@@ -1,7 +1,7 @@
 #EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD
 https://list.iptvcat.net/my_list/s/cbe1cfc2af3f7e9eb292fe360a73a3cb.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="LA-UNE" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
-https://list.iptvcat.net/my_list/s/d563d8d2f7b69b12fcb55069cc08fa6f.m3u8
+https://list.iptvcat.net/my_list/s/4579c84e9d150019f2fec93e799f15a9.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="tipik" tvg-logo="https://assets.radioplayer.org/056/05611/11/1523-mig4ywal.jpeg" group-title="myCANAL CINEMA FR",FR | tipik
 https://list.iptvcat.net/my_list/s/de04e3b89b5014e763aae5ea81c78732.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
@@ -40,14 +40,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FSerieClub.fr" tvg-name="SerieClub" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.yo5cZKw253C6IIk4izsEOQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD", SerieClub
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/480x270/filters:quality(80)/image/6706963ed2954/uploads/media/CHN43FB_cstar_20171124_CSTAR-1.png" group-title="FRANCE HD",STAR
-https://list.iptvcat.net/my_list/s/105adbffd0ea31794686bd1e539d8d29.m3u8
+#EXTINF:-1 tvg-id="Téva.fr" tvg-name="STAR" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/480x270/filters:quality(80)/image/6706963ed2954/uploads/media/CHN43FB_cstar_20171124_CSTAR-1.png" group-title="FRANCE HD",STAR
+https://list.iptvcat.net/my_list/s/36c41513dccb3dcf7ddee2f6dacac2bf.m3u8
 #EXTINF:-1 tvg-id="actiontv.fr" tvg-name="actiontv HD" tvg-logo="https://www.actiontv.fr/upload/media/action-600af632bf000.png" group-title="FRANCE HD",actiontv
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="tvbreizh.fr" tvg-name="tvbreizh HD" tvg-logo="https://tvbreizh.fr/themes/custom/tvbreizh/images/tvb_logo.png" group-title="FRANCE HD",tvbreizh
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://assets-bundle.6cloud.fr/m6/24/svg-sprite/marginless.svg#tevareplay" group-title="FRANCE HD",Téva
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
+https://list.iptvcat.net/my_list/s/105adbffd0ea31794686bd1e539d8d29.m3u8
 #EXTINF:-1 tvg-id="paris_premiere.fr" tvg-name="paris_premiere HD" tvg-logo="https://www.parispremiere.com/assets/images/core/c-logo-PP.png" group-title="FRANCE HD",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="scifi.fr" tvg-name="scifi HD" tvg-logo="https://www.francetvpub.fr/wp-content/uploads/2015/10/scifi_logo_colour_alpha_rgb-300x173.png" group-title="FRANCE HD",scifi
