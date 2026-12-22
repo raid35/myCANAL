@@ -2,7 +2,7 @@
 https://list.iptvcat.net/my_list/s/cbe1cfc2af3f7e9eb292fe360a73a3cb.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="LA-UNE" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
 http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="LA-UNE" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
+#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="tipik" tvg-logo="https://assets.radioplayer.org/056/05611/11/1523-mig4ywal.jpeg" group-title="myCANAL CINEMA FR",FR | tipik
 https://list.iptvcat.net/my_list/s/de04e3b89b5014e763aae5ea81c78732.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
