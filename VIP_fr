@@ -1,7 +1,7 @@
 #EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD
 https://list.iptvcat.net/my_list/s/cbe1cfc2af3f7e9eb292fe360a73a3cb.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="LA-UNE" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.dlTfBEm3Bw1EDWqIp9qP7QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="myCANAL CINEMA FR",FR | LA-UNE
-http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
+https://list.iptvcat.net/my_list/s/d563d8d2f7b69b12fcb55069cc08fa6f.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="tipik" tvg-logo="https://assets.radioplayer.org/056/05611/11/1523-mig4ywal.jpeg" group-title="myCANAL CINEMA FR",FR | tipik
 https://list.iptvcat.net/my_list/s/de04e3b89b5014e763aae5ea81c78732.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/421x/filters:quality(%7BimageQualityPercentage%7D)/image/62a1b8c31f53b/uploads/media/tf1_logo.png" group-title="FRANCE HD",TF1 HD
@@ -41,7 +41,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FSerieClub.fr" tvg-name="SerieClub" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.yo5cZKw253C6IIk4izsEOQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD", SerieClub
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Téva.fr" tvg-name="Téva HD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/480x270/filters:quality(80)/image/6706963ed2954/uploads/media/CHN43FB_cstar_20171124_CSTAR-1.png" group-title="FRANCE HD",STAR
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
+https://list.iptvcat.net/my_list/s/105adbffd0ea31794686bd1e539d8d29.m3u8
 #EXTINF:-1 tvg-id="actiontv.fr" tvg-name="actiontv HD" tvg-logo="https://www.actiontv.fr/upload/media/action-600af632bf000.png" group-title="FRANCE HD",actiontv
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="tvbreizh.fr" tvg-name="tvbreizh HD" tvg-logo="https://tvbreizh.fr/themes/custom/tvbreizh/images/tvb_logo.png" group-title="FRANCE HD",tvbreizh
@@ -93,7 +93,7 @@ https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 #EXTINF:-1 tvg-id="automoto-lachaine.fr" tvg-name="automoto-lachaine HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",automoto-lachaine
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FR | L'EQUIPE 21" tvg-logo="https://www.lequipe.fr/_medias/img-photo-png/logoeqp/1500000002596423/0-0-0-70/4fe1d.png" group-title="Français ",FR | L'EQUIPE 21
-https://dq37unyetkpcz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/92a71616-0de2-4bce-8523-93a2cf5f9304/4.m3u8
+https://list.iptvcat.net/my_list/s/19d19cd9f08b26efa93d979802dd00e3.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD",Sony One Favoris 
