@@ -27,3 +27,54 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/ocs_city/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/ocs_geants/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ocs_max FR" tvg-logo="https://seeklogo.com/images/O/ocs-city-logo-82B9116E5A-seeklogo.com.png" group-title="myCANAL CINEMA FR",FR ocs_max
 http://edge02.cdn.omxx.net/live/fr/fr/unit/ocs_max/index.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="CanalAlgerie.ar" tvg-name="DZ | ENTV HD" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV1.png.webp?itok=BFDLIIuY" group-title="ALGERIA |A| ",DZ | ENTV HD
+enc://v1.zKJ3bTZZ472V3PkQrSSTRg.Q3E9ci0s4G7CKA8n.SNzJO_NGimSONaku6j7HVPqjY101I2j3CeAqKiRWceIRix8uoB31RQct8QVGnSV_sOWvOlgLi1ZTVNn-KYEfA3mj_VTiVc-xiEjmFnuO3NJMoPck
+#EXTINF:-1 tvg-id="CanalAlgerie.ar" tvg-name="DZ | CANAL ALGERIE" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV2.png.webp?itok=9e7qO3Uc" group-title="ALGERIA |A| ",DZ | CANAL ALGERIE
+enc://v1.IhP_nhbc8Cr7yjF_KiUSCA.WkZgyYS2K1d1pc5G.fSZVMOBuEgIp5L2s09EFH7TMdkUmudkaur_zFnG9QxqG0cksHl4vDstEv1bUABLFuxUkVx9t0dSTHEhqUjs5rjqWqiQdt1rHAsowLngckrY3pqTnZxpJD4yP20IQFQ5OqHOLfuCNas8pxw
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV3 AL IKHBARIA" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV3.png.webp?itok=AH9qQ32X" group-title="ALGERIA |B| ",DZ | TV3 AL IKHBARIA
+enc://v1.XmtHCD4tjwYn-oX0mno0ZQ.FOKnyDfX7yW1jibM.86SyYFaBQ_0NDHXHeKi9ynaBNvhhdd3u86jfe81f7_N1dgzXeIqLUPPy3f47Yy0Krscen49foMNj4c2T4nifo10x1klVo38e4FJK
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV4 TAMAZIGH" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV4.png.webp?itok=DwNIsPKH" group-title="ALGERIA |A| ",DZ | TV4 TAMAZIGH
+enc://v1.Yw7J7MmNLn7CGBcZhu8v2A._VmcOV7RKMwpIuP-.rL8tQnoiFzORZ9OaAHvlELHLBAbQNJ1kQWLnTtpZfzqbhM-kXKXpH62dZKZA2L7cSw_sqkmnbQdXWv8amNYMGl6dY6kq
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV5 QURAN" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV5.png.webp?itok=pFFb7BW4" group-title="ALGERIA |A| ",DZ | TV5 QURAN
+enc://v1.35M2hnpbBlZmS2pFbs1WKQ.H0WnMnuU95w0l8m8.r5Eh-0BBbmvQIInAegBPr33QUtbpoawM2hURs_KNkQTvrmGoac4cbgkOune4DPKzw_q0_KKYQ7C5sNpKQf0LZ6aGQrXI
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV6 HD" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-chababiya6.png.webp?itok=CtaUUAMW"group-title="ALGERIA |A| ",DZ | TV6 HD
+enc://v1.w4mQLPLB13xsvVmo0vehEw.Ty0AxFmuqWVIaLEF.QTtA-YK2Ln4y8LEjrcLzlnFRK4OHVncF-FuEYKvo94xinLYXqsqBfVUyMwOUVIsIHtYL8R1m4Y25QuWppQ4xhEq57s9i
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV7 AL MAARIFA " tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV7.png.webp?itok=tA0GQkJI" group-title="ALGERIA |A| ",DZ | TV7 AL MAARIFA
+enc://v1.TckMyLYJutzowy7EyTA9Wg.EsSvojieVncHr0H7.5Gp5o3wxkR2iMd4-TUgFNupKuMowpHXnzhJMZrLQcTts3FRQBDXMvI3-f2D7IY6KJRZLLqtKyXs2F4IwH8Yd-Y3iHbtTS24bfys
+#EXTINF:-1 tvg-id="" tvg-name="DZ | TV8 AL DHAKIRA" tvg-logo="https://www.entv.dz/sites/default/files/styles/thumbnail/public/logos/logo-entv-tV8.png.webp?itok=vbb5FGFu" group-title="ALGERIA |A| ",DZ || TV8 AL DHAKIRA
+enc://v1.In-Re1GU_FGmbgRcLov28A.qYfAt_QJ6TPPLPfw.-M7XhBJJD_RK3bgVM8qkFrER86mXyoVkaWxtF82yr1IqdtUXKzVhtcIozJyNsIeFeNHEoujxMyMRPEtWLL4FuK4y648Rks4-PLk
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL24 NEWS " tvg-logo="https://i5.satexpat.com/cha/dz/AL24-News-95x62.gif" group-title="ALGERIA |A| ",DZ | AL24 NEWS
+enc://v1.5sxAGA6p8bF0u6U30TruhA.w7JAG0fiJ-2rreWL.t6BJ1_mFgYXwtVgP2p8xnaFWvCmTdz9eAi1xbw1GPvqHq2avEBsTT_fwgQF5QVLGvs1bjlOT2KYHnJNfzpK-cwxSrFN1eefFcHdqMnJKi5lbMysidNqKsQ
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="ALGERIA |A| ",DZ | AL HEDDAF TV
+enc://v1.Qv3ZszsPY6bmEEJz5SjZww.R6qMv_gvc8AF3HhE.n5i-V_bO2bPUSswewBxkqXj2YSftfkqZJQJMy2JYXvPkrQdWT_BmTEnjG0zSs6Bl3ZES2XsyPYY07mh5KIKRYlfFU1CvKqbZxhhkA9U
+#EXTINF:-1 tvg-id=" Sport Plus HD" tvg-name="DZ | Sport Plus HD" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sport-plus-hd-dz.png" group-title="ALGERIA |B| ",DZ |  Sport Plus HD
+enc://v1.CPlDpl-QWnbaLKficKU9Vg.XywFL80s7M_6oZIg.yEsARjqtGt7xV-GaeQzEsbmq__aFiabW0gU73tht6K7-AuPsVDWjF2bCFpAMHj0ko43stfw8625PcZPQHDihrGNSk4g81AA
+#EXTINF:-1 tvg-id="" tvg-name="DZ | Onetv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkxTUy6hCjHYxxpyf_4QFoqojnqSdm11VmgBU-L6UoFg&s=10" group-title="ALGERIA |A| ",DZ | Onetv TV
+enc://v1.awOyEL8iLNWP7iA1ou0RaA.5byhXHefI2McSal8._scKwwBJCOK2i2N9jjy8PUH3SauRgcJrPoFSPNAp_MsWRB62K00y_fgUyRcYYwUEEEVIdpLaQ7YzKAuE_wTnFuHsrF9hgwU
+#EXTINF:-1 tvg-id="" tvg-name="DZ | ENNAHAR TV " tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/DZ/DZ.ennahar.news.png" group-title="ALGERIA |A| ",DZ | ENNAHAR TV
+enc://v1.ZeUN7tUAKVAJ0oXZjeXS_A.LQrOLq_Ztvsyr8fA.gjTxZwzplL6a_rnUSDFzNHGf6I183UIb0UQb1lniaSFYcqIOqWjpC955GKz6r5cbNBsPKKQP_5F1eRXfqHzfwA07qsBspSdHMSAjTvI3dx5v1pB0x2U
+#EXTINF:-1 tvg-id="Echorouk.TV.eg" tvg-name="DZ | ECHOROUK TV HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/DZ/DZ.echourouk.TV.png" group-title="ALGERIA |A| ",DZ | ECHOROUK TV HD
+enc://v1.VlejEpeGP2yTTrUwcavB3Q.dp1OTM0FyJCkPAZ2.idu60rqium-ddkiSA0lUKLR_rXel2hJFr2nC8ZtYFzA-r8P5nbYfd_yW0_EeARzS3cHZDZNLEvEVH4hQuh2ohJ1gdWQM7tTGyq4t
+#EXTINF:-1 tvg-id="" tvg-name="DZ | ECHOROUK NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/ECHOUROUK-NEWS.png/250px-ECHOUROUK-NEWS.png" group-title="ALGERIA |A| ",DZ | ECHOROUK NEWS
+enc://v1.ovaW-RwtRqYFgXEF0D9fAg.yJpXmMhGXx4VHAts.G8dCeOjuxuu2tmibtiKF7Sxl75FzmB7N3CQEYheoOLdsUh7rg3erQEc6peZiw7vp2bCZWg8Z4WEuCeTg84tk_0U4cTi7YW_FG599kgfnkDc
+#EXTINF:-1 tvg-id="" tvg-name="DZ | EL BILAD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/El_Bilad_%28journal%29.png/250px-El_Bilad_%28journal%29.png" group-title="ALGERIA |A| ",DZ | EL BILAD
+enc://v1.Pt3QBUYI3QNSpku5vtmYOw.xbJuiJujK7OSlid8.tdpWhu1-nNbrfqOa3iqCcGEiV9hyk6yIMy_V2nzW_HPS7cEQGQyxxdW9biRyA3_gKJP0qRqlR8M2nUakf54CKl_zbzMSkauLj_gYFg
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HAYAT TV " tvg-logo="https://cdn.elhayat.dz/wp-content/uploads/2024/08/LOGO-ELHAYAT-.DZ_00000.png" group-title="ALGERIA |A| ",DZ | AL HAYAT TV
+enc://v1.9JQ4NY5xDAkhKZm-u5Wz9A.clSWfNk1gNgnC81o.22U_eXIacrrypaW98TuPqtuZxDSenUudVdT0U5IE4naB7fPaMFyp9Olg6hi-XUrTVYSNuKgI8R_rciUg4i6x__6uzEu3VGDp3hUgVrRysQdeR8kz
+#EXTINF:-1 tvg-id="" tvg-name="DZ | ZAHRA TV" tvg-logo="https://www.zahratv.net/cdn/about/Logo11.png" group-title="ALGERIA |A| ",DZ | ZAHRA TV
+enc://v1.RtH5wvgcNfmDUl0uCj3ovg.EO8MI8sCh2Nf-xG7.aoy2AmILQ6CaRPWGxRb8wXXjTT3vNEOQX74QcbgfxZ8-FfxmSvlwtoagoKD0oYaeJtsZ03hn0jdDElRfVSGkNu6hpSTqZ-knCE0
+#EXTINF:-1 tvg-id="" tvg-name="DZ | EL WATANIYA TV" tvg-logo="https://cdn.elwataniatv.dz/wp-content/uploads/2026/01/al-watania.png" group-title="ALGERIA |A| ",DZ | EL WATANIYA TV
+enc://v1.gAWv7W39c_PNuOabrozS9g.MKIS2eQgZPmwdfbM.i1XILPcr1sim_ysCJD96uuVayVE2ZvSBzTrHDqocJO7y6de6Y68ESKlJFJP_UhC4OIJWRex1wNJFE4YAxQViX0mCo5ibCcCW0BkbgAlvJiLam1Vnug
+#EXTINF:-1 tvg-id="Shahid Samira TV" tvg-name="DZ | SAMIRA TV HD" tvg-logo="https://www.samiratv.tv/samiratv.png" group-title="ALGERIA |A| ",DZ | SAMIRA TV HD
+enc://v1.xH7TjJNnZbBW0yK8bcKW3A.3uOH9rsiSianvS1x.v4_Aturia2lB46eZEjkn4kjzvH15sG5s0uaq8NkpH3AQUbYTCp-edFu8xO0CuxHkv4wbLlACtXHJY9cCfHyTCO7iMK6dEgaEFjo
+#EXTINF:-1 tvg-id="" tvg-name="DZ | BAHIA TV " tvg-logo="https://www.algerianmediagateway.dz/tv/lugo/1736" group-title="ALGERIA |A| ",DZ | BAHIA TV
+enc://v1.Ip2-NGiJxPCjxTvT-YaBEw.6YmZXeixlj1vTQu3.VMQUrKMxD_qrjDUS3WRlxMbyZHu3Ui01TCKEAkBl7JFu1DOFro9Yko1GCmeVeitgGhZ1bDoVuUdplWGTsIusPs3cMZZct4Yr5w
+#EXTINF:-1 tvg-id="" tvg-name="DZ | EL FADJR" tvg-logo="https://alfadjr.dz/logo.png" group-title="ALGERIA |A| ",DZ | FADJR
+enc://v1.TSxrlsIStzCm2oF_RaOVaA.MmUDyHAsnrSXM6PT.2VKRokQnZgHlewsNtbLwBCQDEXEmoyVRRZWScT8cbmZNiwQrXpee0ItM-tBB2U4RqAfEyzHuyr3r5UoFxZjgeQ-l6rmrBZk0qyrzWgDdjC97Oh1VSw
+#EXTINF:-1 tvg-id="" tvg-name="DZ | EL DJAZAIR N1" tvg-logo="https://i5.satexpat.com/cha/dz/elDjazairN1-95x95.gif" group-title="ALGERIA |A| ",DZ | EL DJAZAIR N1
+enc://v1.j9U-0adMPOUGNu_56QOABA.0B6Je7pSINkMVC9D.ER3m99ful-i_PKGiFPcjYkZ06wauWOBz4Lf1SHvcIhp2jsFadJP_hPdM_4vcEvKdv7-1Q9Mbm4vY5etuj-hdv3tSey-5oiQoS2A3UgeCioTj
+#EXTINF:-1 tvg-id="" tvg-name="DZ | ALGERIAN 4KIDS" tvg-logo="https://4kids-tv.com/wp-content/uploads/2024/07/logo1-4kids-1.png" group-title="ALGERIA |A| ",DZ | ALGERIAN 4KIDS
+#EXTVLCOPT:http-referrer=https://treatimage.net/embed/b4zuyw944nsi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+enc://v1.QSXAEu5t2NTBCvl_QqL0FQ.QjEQW5Nwvcxm0xy3.MrRwST6ZsfmJs6h8RskGtvXeuxT6wx9SQC2BZSyXOH-IGSMi8UAvS5nhORHWcLazb-vidCJhJvAgWdOyS5amkMXotIwSS1bJ2xmbNfSDErpm6ms
