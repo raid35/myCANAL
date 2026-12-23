@@ -88,43 +88,55 @@ enc://v1.32gG_9iouS-LGt1CstX-EA.9NkfA_SoSpy0PT-7.z7yGllLr3o9ScaSkmlQCkF6kNdw15tM
 enc://v1.u7SJ4V84Z-9QZcN5EKHWTQ.6xz2ROQJyZyMDzk6.gZ0o4JS5bcaOjiapcTzi0JhCKaA0899zx-Joklz6JYo73B8ttTEHTWg4iowKJtm08aZY5KClLUH9wfv15UpQG_0YtpWzRu3Ky3NQfF-AA_Z1yIxxGZDiSwdlUw
 #EXTINF:-1 tvg-id="ushuaiatv.fr" tvg-name="USHUAÏA TV HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/142/canal-ouah/CHN43FN/CHN43FN_142_20211018" group-title="FRANCE HD",USHUAÏA 
 enc://v1.Yj2Dzav9ts96cfqJyrTuew.cMRc6CuVkslnJly4.qmPYZl89WzLc6yB6AtXhvjxF62rbLZVBSmMc6C65hzFJw2ezcnyVHOxbHh3KH0CnYT9pSVT1RAB3tmI4rdezHVDFDkx9LFAgIuyjOUQ_q5arsaME_UkWzYm3zghLdmGr
-#EXTINF:-1 tvg-id="animaux.fr" tvg-name="ANIMAUX HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/54239442" group-title="DUCUMENTAIRE FR",FR | ANIMAUX 
-enc://v1.gGX6pCsPzzFUw2DI-Vhujw.Wqallh4wBU7sFebL.ahMzmLF5ggqw_vZmah7RCgGLJ--1QWEKGQBLDcue7KEYJe8EF2uwyewqrZKO6wThQpDPKQDWlJEFOMxJLMfNmhKO6dUxBzndzRbrvLJ5Otw6D_OnhJVI_lX4PvRtcE7Yu4DRZg
-#EXTINF:-1 tvg-id="chassepeche.fr" tvg-name="CHASSE & PECHE HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/44978855" group-title="FRANCE HD",CHASSE & PECHE 
-enc://v1.obXfkGAYltue-lQbr5-P8Q.DNU4RbGtxcE9hrN4._xPxje9oAKMOUkCT_Rnboxf3Q5zPg-TxhxbhR9DIe51vV3mhsAb0wyYJjsH9jkYeGzRCd6nUk1fhFF3zIucyEWZX_M_g1aAtAbqcLE_LzSvpGmMSFRS8NZu4-unmD-r7zbQ9FDESs6GLQX3z
-#EXTINF:-1 tvg-id="ScienceEtVieTV.fr" tvg-name="SCIENCE & VIE TV HD" tvg-logo="https://www.science-et-vie.tv/upload/media/svtv-600af7be54ccb.png" group-title="DUCUMENTAIRE FR",FR | SCIENCE & VIE TV 
-enc://v1.LXAqqw9qW-FJDOCs4g8-ug.1ob0isUbmZkvY0Nh.eZX6_1GHjkKgmxD9LfEFPT09JMJVgcHFTUNcO2xR7_S68-qIRTjFzVcir0zL_dWOTRwtPS7Fbi7z95EFRimxPXpa_-VdG7yqwhaW0bOXfoqh9uKjhmdv7LGGqiJO46PexUuv1KV4rQ
-#EXTINF:-1 tvg-id="histoire.fr" tvg-name="HISTOIRE TV HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/550/canal-ouah/CHN43FN/CHN43FN_550_20211018" group-title="DUCUMENTAIRE FR",FR | HISTOIRE TV
-enc://v1.fPEcTeRUGp-YO2VnEjDhDA.xE3hT9GysLZHPvXn.8nCuiyxXvVpIbeAQH_r069RwZI8axrJuGcNL0X_FtgREdvNoFrNl23h_iX5Ck7uCkB8f65h-_uwPDOwOdazgsb5B-auy8mIV7Y280MqpL8iEtN6Ap0blwAJbDnr5MUamfQ
-#EXTINF:-1 tvg-id="toutelhistoire.fr" tvg-name="toutelhistoire HD" tvg-logo="https://www.toutelhistoire.com/upload/media/tlh-6012bcb35c363.png" group-title="FRANCE HD",toutelhistoire
-enc://v1.OToQ9Vc1ppR_UW4FKa7InQ.LgRXEA1VQnuKLkfg.LQsoT4VmRbivVkSjfJyBI046G0I-4m66-mBaW4dcbGQaL_sotRTGf_80NKBkhsDfDXUIcZBVpTIp-9OXfKgVFTSgF-3VFfuxInxMJ_gMUCA68DgyjZZMN-cPPtYh2rcmQY6AHp7YPys
-#EXTINF:-1 tvg-id="RMC Decouverte" tvg-name="RMC Mecanic" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/17d8a9a0-2d6b-445b-91b2-100338bb7b5a.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR | RMC Mecanic
-enc://v1.Z7RLb6pccMfFUZM9x8hwQg.pEFlkGpJ2msUF01U.-XNIhHTYf_Rx1i4cVcff8WCjEyB5mRT1Iz-CF9I8yee6ywg2anCNyOrC02lXeKQdclzQfKIaRcVbeDc4az3CK9Xy6C65uX11Y8KGHHCoJ2pBrr5Hh8Cd7A
-#EXTINF:-1 tvg-id="RMC Decouverte" tvg-name="RMC Decouverte" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/17d8a9a0-2d6b-445b-91b2-100338bb7b5a.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR | RMC Decouverte
-enc://v1.INI6WoO9WxNNxxM8aRgHSw.oVVYOHa-AFQswVso.kSaWxpcvJAii0J8Wu7JAS5gZwx6aQsTKCWS__NGDCxm63z8ICIyw8z2ODWTjiahoi29I4MhLNgmU0gyK65Yq1qzC6yP-wRi_8l5lZqDsgsaMVhlYYLIj7rfverCz1jpMnVl96k5Crj6LU00
-#EXTINF:-1 tvg-id="RMC life" tvg-name="RMC life" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/d3410adb-a863-449c-a5cb-77dbe5c9565c.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR | RMC life
-enc://v1.vdfncACU65o5mQozM-txEw.AjUjggVwepQivW9_.yrZTkxh8Nw0ovuS6I817GHingC7S4gA4fiV8XuqkIqUjqjpkcaLHkWuxncomvDOR2uBhWhuATDS9UM2YHuKw9Zj90sSAK1EMHWlacj1v-X48yCuQFpzeBq78GRlmcvlSu3o2hwhR
-#EXTINF:-1 tvg-id="RMC Story" tvg-name="RMC Story" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/d3410adb-a863-449c-a5cb-77dbe5c9565c.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR |RMC Story
-enc://v1.vjdXqTTCsF_utif5dwdpFA._s18WIOb4K0q4vgH.lxm_iH9DSEk0FWfk5PUUIKSOk6GXVOISN50YT9vAjhaQR_CR3W4aSTozRIDUCbK-ET0QA8UnFvi0x4C1zfJZq7G7LV890ZLx9VQ_Q5fj1ZdhhdGrt6eF_MV-6JIXe9ezwiC8--6_
-#EXTINF:-1 tvg-id="RMC Story" tvg-name="RMC After Foot" tvg-logo="https://io-fsly.cdn.rmcplus.fr/imagescaler002/rmcbfm/production/configimages/d3410adb-a863-449c-a5cb-77dbe5c9565c.png?height=54&dpr=1&fit=cover" group-title="DUCUMENTAIRE FR",FR |RMC After Foot
-enc://v1.LEZm5MVvHHn_sk1hkzLE2A.P2MJcilu_SJJ1d3v.Ukx57iI6PstFvmtN7L_-YfYasKA6g-37hiuD02CAU3eacwia99Wg7c28wzJDLAji8T0Afvm9MHZ4iigTUd4eDKlLqFMfe9XFb5gjmLJmwmPD3gFNxJS0CQ
-#EXTINF:-1 tvg-id="NatureTime.fr" tvg-name="NatureTime HD" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.asJsCxmEdYOj9bJwE2FfXgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="FRANCE HD",NatureTime
-enc://v1.KoOWZOQQTPWzTXZZ1Vxv1A.P2G1PALhXV1dH1G-.IyxKxOkZtIxzEVaxYphPX_sLGnJ4ALJTyOcH2-xuuYOnRQ2iE5cA7s1D8P8ZnEvY_lTNt63f96I04bA3mfSK_qL95_iEoHpF-MkgkL0oaGyGeCvHSwfRng
-#EXTINF:-1 tvg-id="VosgesTV.fr@SD",Vosges Télévision 
-enc://v1.q1lRhwpEhYrjrdEZitU1Ow.F1qu7FIDliJMdIBD.Y__QV6OcLHmGH-KlrNFkog3xKeKA7b2Ht2ZcD0Vaf0nX8B6GlB1TyD-m9URN-YdH-aSXOIZv1QWH9aSxtr9Aws6J-qkQw8E4R0ZjV1pQYN-r
-#EXTINF:-1 tvg-id="automoto-lachaine.fr" tvg-name="automoto-lachaine HD" tvg-logo="https://www.automoto-lachaine.fr/upload/media/logo-automoto-5fbb171ff21f2.png" group-title="FRANCE HD",automoto-lachaine
-enc://v1.NrISGcPTH5-vAVVoDQAiLA.3Q1D6kWpw-SJXgdq.OgoulgGAY_HDO3uHe7o_bVXQ0TPeRTllQ9hpRArwtBd3CEIOMwMUT3O5ryHVlr2kzH3ErcSn_r_qO7qIJ-p0bwOSLs0OeRthNvpWOALaBoxUnztxxE_GwSIuoCZfQ7-bXX2kAro
-#EXTINF:-1 tvg-id="" tvg-name="FR | L'EQUIPE 21" tvg-logo="https://www.lequipe.fr/_medias/img-photo-png/logoeqp/1500000002596423/0-0-0-70/4fe1d.png" group-title="Français ",FR | L'EQUIPE 21
-enc://v1.LMq7cUQW2EHY-MzX_Q23hg.6lyPx9-Dnuy7ybyJ.xt8lEweZzQa2gkvtgHBXWu1yWH0vgOp4QfwjKPbSbmuDC-p-2VVsGFlpkUqugQTbJxFSMf9NHo7VzVStiREneX3dla4Q7_A5wBneciLZCdoTfjwCLpoB-w
-#EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD",Sony One Blacklist 
-enc://v1.TK6yiwi1DcLD6xEUN3RdMg.hAeCDWUf2aCHV5lg.IHAPCNgeqIpX1susvwEBeYoJQoZUaQBb4G-BHsV83PzFQIta0HVOieqP9r5ytRqd6RJmbujq1hWA-MtrHYerk5E3F6iXy2tvEDuXAgNj2Cwpx-WVCMtochcaKoMAGnAK3Wve_r5L3zGsgtWMVpPqrKLGj8-aZqQ8bXfq-KeNNl9ooi9ocOwhC7sHA2tXIFUvGXxVFZaQ-s6GDbV7t82UNRf0FITFSbCgls7BlB2DMFBYO0DPgdh3HRTZBD3HPHXyDq5vIMc
-#EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD",Sony One Favoris 
-enc://v1.PVOZFHOhe72AklkrJCIf4Q.th0iZ6tbHiEg2Tb3.jetGQWUr2eTOV-Rzbuo455QPMa83KBT25ks9DGSksia1hWdPYzMzHC3ROnT3ZFFpUUZiHNImyZPkzFCxWSG7bMA7pQudFepfSqRapOZSAPt2dARVr-LKEKq7WWR_MwNfUhvTA7aWhEmF7r949EMC7pDd8yLtHKpTGNFQeGlitN5XOHDsRdCBiuUefwaVRWQSu_BEw-gYh9r3Ej9lnnAv6tqxHHhp-UCcNH38QfTpHxwcOO1LlA6Nyx8rGHhrLEfK
-#EXTINF:-1 tvg-id="SonyOneHitsAction.fr@HD",Sony One Hits Action 
-enc://v1.qTsgvuxDg8W8T_VHKeuQtA.LWgS8iSgC-nPRj0r.GqaJneMUeNTKLB07klIIwMHkGvKKmU3vrWVTcw9bfd17BugKNQDjDIFuafTEpf5MWeWCDr2rCxOqk6xUSCAWL_3ZWd05AfpSN3oC9NpPLQv_OAdrn3GfoWYobpE9AAgfZ1VLMQhdiIyxOCaRl0nbQU_lwKSiFHJhthfJ9cZEzr2aPMIZxWPWxf1rp9xKOl5dbXkwC1Fml1jYRr8sdmNGldBqg7uJtRadu2Y5kdSYQ1SVZYZK206JePmBz7PnNZiWEgQ7
-#EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD",Sony One Hits Comedie 
-enc://v1.MpvtlsLit0IzIu7wT2wXwg.A9onhPK8p5LKOu_X.YeW7w61Sh3B2WQ7W2x99CLByYzOM7SlNYX9cMOHdABDJ9mCyC8cAvWjGhY7GyLK4sESM7LE87Bobq6UvGvtQ8267Z8dwzKgihhIv6SzZqZrC-xmp1uLGejgaF2pZDXoJAhMlmE4LgnmwRxua4TaIe_6ncnqtbjZiRCkxaZh-m47blCB5gJDQk47B99nc6t9NTps2NL8zH8JLpeLWc2RUrUwQJhCEn0lj4CxkC9hNipBFyKcx_f6SwC3AuI2KbCE7qFBj
-#EXTINF:-1
-enc://v1.fz14Jcy1Mj2zgIgtYXUT0w.Qcjods0rvqH-GEUh.1uapzYAHd9imrihR4A7RhqBIidKMFU_q5PFEX147ta8ENCeV5BCY_Pi9D2FvSBUoTtSm_0FtUqOcedsFtjV6jvlPGmHI53z-S21YpgRnZ2Y9jfad1HBdKQ
-#EXTINF:-1
-enc://v1.cP2lm5lsI2DGsXeJVdzLGw.xtzxU79e04okr9dm.gdHkmlKpk3MJIoG_kWuh2i5NV2zF2BIl1o7m4bg-unxnJo-vRNoAqR2hPrmUQM6wlEklVhrmX52Y2d8ZWJsC7BPQ5z2zoMTYJ5UZubx53o88Hcz8LPblWg
+#EXTINF:-1 tvg-id="Fox sports 4k" tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2019/09/Fox4KHDR_featured.png" group-title="ALL SPORTS",Fox sports 4k  
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1f68713028d439ec03be07f56c1d6213:20093db6455160fffed4c394def3193d
+enc://v1.Xcalg0JHPK72BvW3iiZ9hw.E4ut52ZKC0z6oj2_.42xce--wSw47Yve1k_p4zQJIm5lPIyfPj-jyqoRA0JhlQbW71-h-YJNhHGZWLICsB9Go9dooYky-zYDMC62sP3GD5aZRcfLJbMDCphoGTpNEoJhVxx12NmxbdkD8YrbmebVcEGdBi63u0Yknf1cP0LQWEsqNTo04NaTYhuCGLED9hXd0fQ
+#EXTINF:-1 tvg-logo="https://sportshub.cbsistatic.com/i/2018/01/20/7a5e8c01-1689-4311-b483-23b65c09516b/firetv-1280x720.png", group-title="ALL SPORTS", CBS SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+enc://v1.OHUqVuQlGjNhrG2XKyMpig.a5Ked_l09-C6GkGp.s-GseHSv95bDR_YiQWG4EJGbJXhDNZ1LlpcKTFNhij18fuxStvDawneod0v3VIiRvM3e006F7TJQeZwbD4lO_Ldz8ENkNtAHTUG0PsiY7V6BtaOM9BA6kd8beOOkcY4szT6DJlRLmy34-SHiD2vUKScjYEQWEQhoKaYS6LJah7sgtgCCsemFuxHvkti5PZmE
+#EXTINF:-1 tvg-id="Fubo SPORTS" tvg-logo="https://streamingbetter.com/wp-content/uploads/2026/05/Fubo-Sports-Network.jpg.webp" group-title="ALL SPORTS", Fubo SPORTS 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+enc://v1.WIWcN89PLDIW3EXq2Py2UQ.XdtiwT9L3wJdKdtC.X3jNZWv6SUKhMqe039oMeYILmC2cAp5AObwJVvFQn7pEkdGws69Kd_YMbSCKc_YSqRZ7ikID8miWRInyP6ImSIwxwjlsYs66PYs6nmHYPdkv-oejYYeswfgw-lqjSo8lxdI-XuiuPI47qCHSuWxSMN4D1WzjMFeFPDV3hZ6gZxfcfawDAnp3Rv7Q
+#EXTINF:-1 tvg-id="Fubo SPORTS" tvg-logo="https://streamingbetter.com/wp-content/uploads/2026/05/Fubo-Sports-Network.jpg.webp" group-title="ALL SPORTS", Fubo SPORTS 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+enc://v1.fefW4HJsIhB7tHa311lX2A.XEP1ePnRE2D1SXMd.iZdPDs2VXuzKPzsBntuspKL5ej0zbIcgg0wBm57WvHVcJYDv7L2s3bSGQOmYZAXpQkkkN24rp_KwrS-v8pvwTFUMFldrBxvBeW450UlA5xo-kUidaUWDpuQVJbnfAjwy36oDOYWDaphYkyMedmE83uReusS_Cvd6kwONI2DHRRyw8raA09pghhOttu0KLPKQ
+#EXTINF:-1  tvg-logo="https://iili.io/KYJqv0G.png" group-title="Amazon",FOX SPORTS 1 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15
+enc://v1.LHGdoDQyavtFMDTMmWWprg.Dhr_2WHSpT8wE2Vt.JSnWbuivSwgLGy2SDWhz_-Pdhho7gyT2FnxhBb_xZ6fi2EGGweDSt0JfYjOAkogyAJ-D83ZKj62uk08fViJB9ysAXRE-knpkqSFCAgW_E7KwUjmkbnw9GTMHPt46Y2atgVydwjqA2lSCKF_r4C_qH_Ii_8YqPFyztViLMij7Hz5dW-sncmLULthW
+#EXTINF:-1 tvg-logo="https://iili.io/KYJC4V9.png" group-title="Sports",Fox Sports 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+enc://v1.2gDEiRfDHlvemEMOqRzXyA.BHdWzgycaT-Z7tQG.J42CMCYaZqCsJ0PY3MnnCY7ykYgObd7ldK1MWd9bj0vbyAt5835mFDmED6wDx9i8RI7N0QMQ4aj6i3TONDhV0PF7SWkGsTgQ2EEjXlykNz_VNIqtQ7HbggiFLICdKdN6n_UWfVn-_Jnmy7bdJdqXETqr5ni2Xik6f2UtRq7dBOk8UMDyZtbLGlXjnE3ssK7x
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.F_cRi29gDVjvm3vYoLkyUwHaF2?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="American football", ESPN DEPORTES 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+enc://v1.hPoFsU-DODgmDDZ3OMTPMw.6hgT1B0PiIUdzAgC.77uxBCb-JcnEZUpGqlJaI09L6d8wAC-l5UIBGao8JzLvCeCl-Ddz6jjn9pBBMV9JdxjkVH7bZt24w_7aqLINi3M8QLxiLGnD2Ktcz5Hcdndz7iWRcHAxfu0KCxilzMARduMi99pg26NIO8WSgDk8
+#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",ESPNU HD (720p)
+enc://v1.UVnXFjA9Sagl3Niuyp8W7w.2EZMldZ1wKYS2gQu.l5v3I_z-dTrOZ14gx926LQ8kLP1BwQpzwA45FNw0rFmFefu3gS5JK2yy_7Hy8eTom3ko_lQjo-rEBl560-ysMBGfOpY
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports",ESPN (United States) HD (720p)
+enc://v1.JM0-S3MAt_UuPPlyEnIG0A.2glj_bHYvG-JKWs4.fFGjLQl_K4tlxzUoTbq-rtTK1qLROqq9J6bY985If_wrurZA83x62h6fIYwaMoZQ4WEPzhyLdFlTOsJygYwkOIyg
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 HD (720p)
+enc://v1.mOa9NMWlQxkJJ2EIRTP9gg.3JiQLXGBmQrNLQaT.LZ5axkOiA75DdjJhCRKgd9KBszgbs4mtqrA6klujLRmmHfBnzcOuYbac--6LDZCPRQR2nc2sEsRle_oCvFZeszCcMMk
+#EXTINF:-1 tvg-id="nbatv" tvg-name="NBA TV" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.Zcg7JCGOY_tHJQ5B9cmd3wHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="aiv",NBA TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef
+enc://v1.Gp-YjVVNgI6fpDMWvj09fg.tzGTMqhOMeFI9JhD.Uta6PyNb5sFx9Ftp10TlsYW7gLLHorAZz0PO-cwNzLMyF5so3N-la9pG9MZCsThekg06oAVgE4KLVOr7PT_rT0997VKM1zjSrX9WJATPPWCBVIrLERyk0yxESUUBd9YY_VzYjt3FuXdQDTWl8R7VSSL9WXqloYKSDkcSDugxJvFCaHplor3QUV3V0kXwACjt
+#EXTINF:-1 tvg-id="nbatv2" tvg-name="NBA TV 2" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.Zcg7JCGOY_tHJQ5B9cmd3wHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="aiv",NBA TV 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99
+enc://v1.nAI4mHFHymWi6x3AwVUnkQ.1oxra6JoSI2wSG_2.5WhhtdipyXOG1YCfMHon5M4PSDv7GJ8RvlT4O-OWAL4m26hSXNx38rtqa_rVzbndxIUGUk8PPMNAWBEllraTexC_2lEjlrw0KgtNGR9GXzO6BSmbclVQlB5cwTQ08a3InKlhsrHr2gpCtWLX46YjSheEmW7t836M9h5sw6q7ltzZr7Zv9nGTJVpQ6egIDt4o
