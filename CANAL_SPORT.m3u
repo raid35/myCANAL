@@ -3,4 +3,4 @@ http://pro.netmos.ovh:7355/live/31599265557939220/U09ZEDdu@6X!PeD/283247.ts
 #EXTINF:-1 tvg-id="canalplussport360.fr" tvg-name="CANAL+ SPORT360 FHD" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/1920x/filters:quality(%7BimageQualityPercentage%7D)/image/699dc96a34273/uploads/media/C_360.png" group-title="SPORT FR",CANAL+ SPORT360 FHD
 http://pro.netmos.ovh:7355/live/31599265557939220/U09ZEDdu@6X!PeD/283256.ts
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="CANAL+ SPORT FHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40075/canal-ouah/CHN43FN/CHN43FN_177_29082023" group-title="SPORT FR",CANAL+ SPORT FHD
-http://edge01.cdn.omxx.net:80/live/fr/fr/unit/canal_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/fr/fr/unit/canal_sport/index.m3u8
