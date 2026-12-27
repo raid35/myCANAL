@@ -1,16 +1,16 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/aso_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/aso_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/delal_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/delal_sport/index.m3u8
 EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
 http://edge02.cdn.omxx.net:80/live/ku/ku/unit/duhok_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/ld_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/ld_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football",  PARAMOUNT+
 http://edge02.cdn.omxx.net:80/live/ku/ku/unit/nrt_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2
