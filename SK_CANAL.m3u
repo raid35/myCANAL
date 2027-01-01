@@ -1,70 +1,70 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133852.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133852.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133856.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133856.ts#Intent;scheme=xmtv;package=com.example.sis;end
 EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133855.ts#Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133855.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football",  PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169474.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169474.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169471.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169471.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169468.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169468.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169465.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169465.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169462.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169462.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169459.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169459.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169456.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/169456.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN 
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/177916.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/177916.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.jAwHo%2f5Qf%2fE2300%2fiQCw6A&w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", DAZN
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO 
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/web/logo-min-remaster.png" group-title="Football", PRIME VIDEO 
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIF.DCxZ3MhXNBTwfr7jHyt5XA?w=271&h=174&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", VIX Español
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIF.DCxZ3MhXNBTwfr7jHyt5XA?w=271&h=174&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", VIX Español
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIF.DCxZ3MhXNBTwfr7jHyt5XA?w=271&h=174&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", VIX Español
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIF.DCxZ3MhXNBTwfr7jHyt5XA?w=271&h=174&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", VIX Español
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.example.sis;end
 #EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIF.DCxZ3MhXNBTwfr7jHyt5XA?w=271&h=174&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Football", VIX Español
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.example.sis;end
 
 
 
