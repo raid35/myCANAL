@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133852.ts#Intent;scheme=xmtv;package=com.example.sis;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133852.ts#Intent;scheme=xmtv;package=com.example.siksa;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
 intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133856.ts#Intent;scheme=xmtv;package=com.example.sis;end
 EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
