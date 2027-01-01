@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
-intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=xmtv;package=com.xpola.player;end
+intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts##Intent;scheme=http;package=com.noda.SunplusPlayer;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+ 
-intent://XPOLA9094sxaRllWSJ-vnq2btqCml7eeS1hob1qt-sDg9hD3oPQH8Th_fHhvuUyrFe0GWwn1EeEwIVVaLg5A6h1del8fBSUQ#Intent;scheme=xmtv;package=com.xpola.player;end
+intent://XPOLA9094sxaRllWSJ-vnq2btqCml7eeS1hob1qt-sDg9hD3oPQH8Th_fHhvuUyrFe0GWwn1EeEwIVVaLg5A6h1del8fBSUQ#Intent;scheme=http;package=com.noda.SunplusPlayer;end
 EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
 intent://uk.redhatiptv.com:25461/live/redhat11158/66695395/133848.ts#Intent;scheme=http;package=com.noda.SunplusPlayer;end
 #EXTINF:-1 tvg-logo="https://www.paramountplus.com/assets/images/intl-landing-page/pplus_marketing_site_logo_white.png" group-title="Football", PARAMOUNT+
